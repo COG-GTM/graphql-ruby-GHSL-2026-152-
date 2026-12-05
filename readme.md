@@ -32,7 +32,7 @@ $ rails generate graphql:install
 
 After this, you may need to run `bundle install` again, as by default graphiql-rails is added on installation.
 
-Then start the app with `bin/rails server` and open http://localhost:3000/graphiql to run `{ testField }` (GraphiQL is not added to `--api` apps).
+Then start the app in development (the default) with `bin/rails server` and open http://localhost:3000/graphiql to run `{ testField }` (GraphiQL is mounted only in development and is not added to `--api` apps).
 
 Or, see ["Getting Started"](https://graphql-ruby.org/getting_started.html).
 
