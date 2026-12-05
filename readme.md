@@ -11,7 +11,7 @@ A Ruby implementation of [GraphQL](https://graphql.org/).
 
 ## Installation
 
-Install from RubyGems by adding it to your `Gemfile`, then bundling.
+Requires Ruby 2.7+ with Bundler. Install from RubyGems by adding it to your `Gemfile`, then bundling.
 
 ```ruby
 # Gemfile
@@ -24,11 +24,15 @@ $ bundle install
 
 ## Getting Started
 
+The install generator runs inside an existing Rails app. To try it in a new one, [install Rails](https://guides.rubyonrails.org/install_ruby_on_rails.html), run `rails new myapp && cd myapp`, then add the gem and run `bundle install` as above.
+
 ```
 $ rails generate graphql:install
 ```
 
 After this, you may need to run `bundle install` again, as by default graphiql-rails is added on installation.
+
+Then start the app with `bin/rails server` and open http://localhost:3000/graphiql to run `{ testField }` (GraphiQL is not added to `--api` apps).
 
 Or, see ["Getting Started"](https://graphql-ruby.org/getting_started.html).
 
